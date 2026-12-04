@@ -1,4 +1,4 @@
-package PBO.src.KUISPBO;
+package src.KUISPBO;
 import java.util.Scanner;
 
 public class Soal2 {
